@@ -454,7 +454,7 @@ class MovieRatingPredictor:
         ax4.legend()
         
         plt.tight_layout()
-        plt.savefig('/mnt/user-data/outputs/movie_rating_model_comparison.png', 
+        plt.savefig(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-2\movie_rating_model_comparison.png', 
                    dpi=300, bbox_inches='tight')
         print("✓ Model comparison plot saved: movie_rating_model_comparison.png")
         
@@ -483,7 +483,7 @@ class MovieRatingPredictor:
                verticalalignment='top', bbox=dict(boxstyle='round', facecolor='wheat', alpha=0.5))
         
         plt.tight_layout()
-        plt.savefig('/mnt/user-data/outputs/predictions_vs_actual.png', 
+        plt.savefig(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-2\predictions_vs_actual.png', 
                    dpi=300, bbox_inches='tight')
         print("✓ Predictions vs Actual plot saved: predictions_vs_actual.png")
         
@@ -509,7 +509,7 @@ class MovieRatingPredictor:
         axes[1].grid(True, alpha=0.3, axis='y')
         
         plt.tight_layout()
-        plt.savefig('/mnt/user-data/outputs/residual_analysis.png', 
+        plt.savefig(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-2\residual_analysis.png', 
                    dpi=300, bbox_inches='tight')
         print("✓ Residual analysis plot saved: residual_analysis.png")
         
@@ -530,7 +530,7 @@ class MovieRatingPredictor:
             ax.invert_yaxis()
             
             plt.tight_layout()
-            plt.savefig('/mnt/user-data/outputs/feature_importance.png', 
+            plt.savefig(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-2\feature_importance.png', 
                        dpi=300, bbox_inches='tight')
             print("✓ Feature importance plot saved: feature_importance.png")
         
@@ -538,7 +538,7 @@ class MovieRatingPredictor:
         
     def save_results(self):
         """Save evaluation results to CSV."""
-        self.results.to_csv('/mnt/user-data/outputs/movie_rating_model_results.csv', index=False)
+        self.results.to_csv(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-2\movie_rating_model_results.csv', index=False)
         print("\n✓ Results saved to: movie_rating_model_results.csv")
         
     def run_complete_pipeline(self):
@@ -588,7 +588,7 @@ class MovieRatingPredictor:
 def main():
     """Main execution function."""
     # Initialize predictor
-    predictor = MovieRatingPredictor('/mnt/user-data/uploads/1778221092442_IMDb_Movies_India.csv')
+    predictor = MovieRatingPredictor(r'C:\Users\as330\OneDrive\Desktop\GIT\IMDb Movies India.csv')
     
     # Run complete pipeline
     predictor.run_complete_pipeline()
